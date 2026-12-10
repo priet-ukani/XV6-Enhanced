@@ -1,0 +1,30 @@
+# RISC-V xv6 build outputs
+initial-xv6/src/kernel/*.o
+initial-xv6/src/kernel/*.d
+initial-xv6/src/kernel/*.asm
+initial-xv6/src/kernel/*.sym
+initial-xv6/src/user/*.o
+initial-xv6/src/user/*.d
+initial-xv6/src/user/*.asm
+initial-xv6/src/user/*.sym
+initial-xv6/src/user/_*
+initial-xv6/src/mkfs/mkfs
+initial-xv6/src/fs.img
+initial-xv6/src/kernel/kernel
+initial-xv6/src/.gdbinit
+*.o
+*.d
+*.asm
+*.sym
+
+# Networking exercise binaries
+networks/PartA/basic/c
+networks/PartA/basic/s
+networks/PartA/rpc/c1
+networks/PartA/rpc/c2
+networks/PartA/rpc/s
+
+# Local editor/OS files
+.DS_Store
+.vscode/
+.idea/
