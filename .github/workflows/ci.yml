@@ -1,0 +1,29 @@
+name: xv6 Build
+
+on:
+  push:
+    branches: [main, "feature/**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  kernel-build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install RISC-V toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential gcc-riscv64-unknown-elf binutils-riscv64-unknown-elf
+      - name: Build Round Robin kernel
+        working-directory: initial-xv6/src
+        run: make clean && make kernel/kernel SCHEDULER=RR
+      - name: Build FCFS kernel
+        working-directory: initial-xv6/src
+        run: make clean && make kernel/kernel SCHEDULER=FCFS
+      - name: Build MLFQ kernel
+        working-directory: initial-xv6/src
+        run: make clean && make kernel/kernel SCHEDULER=MLFQ
