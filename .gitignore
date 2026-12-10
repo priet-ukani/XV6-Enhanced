@@ -28,3 +28,7 @@ networks/PartA/rpc/s
 .DS_Store
 .vscode/
 .idea/
+
+initial-xv6/src/user/initcode
+initial-xv6/src/user/initcode.out
+initial-xv6/src/user/usys.S
