@@ -1,0 +1,19 @@
+# RISC-V / xv6 build products
+*.o
+*.d
+*.asm
+*.sym
+*.out
+*.img
+initial-xv6/src/kernel/kernel
+initial-xv6/src/user/_
+initial-xv6/src/mkfs/mkfs
+initial-xv6/src/.gdbinit
+initial-xv6/src/gdb.log
+initial-xv6/src/qemu.log
+initial-xv6/src/compile_commands.json
+
+# Host build / editor artifacts
+/build/
+/.vscode/.cache/
+.DS_Store
